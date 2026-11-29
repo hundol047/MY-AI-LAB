@@ -1,4 +1,5 @@
-{"fetchedAt":"2026-11-28T02:05:36.316Z","source":"한국관광공사 TourAPI KorService2","places":[
+{"fetchedAt":"2026-11-29T00:45:57.852Z","source":"한국관광공사 TourAPI KorService2","places":[
+{"id":"127842","type":"12","name":"몰운대(정선)","address":"강원특별자치도 정선군 화암면 약수길 1330","lat":37.3181031742,"lng":128.8117207905,"sourceModified":"20261128013002","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"125655","type":"12","name":"등선폭포(삼악산)","address":"강원특별자치도 춘천시 서면 덕두원리","lat":37.8260361119,"lng":127.6589480112,"sourceModified":"20261127173110","hours":"08:00~17:00","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"128722","type":"12","name":"칠성산","address":"강원특별자치도 강릉시 구정면 어단리","lat":37.6552361612,"lng":128.8931359305,"sourceModified":"20261127171234","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"127473","type":"12","name":"오색약수터","address":"강원특별자치도 양양군 서면 오색리","lat":38.0771649879,"lng":128.4455244067,"sourceModified":"20261127153342","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
@@ -1271,7 +1272,6 @@
 {"id":"125680","type":"12","name":"천불동계곡","address":"강원특별자치도 속초시 설악동","lat":38.1575549755,"lng":128.4701233043,"sourceModified":"20251204104246","hours":"코스별 상이하므로 홈페이지 확인 또는 전화 문의","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"125736","type":"12","name":"기미만세공원","address":"강원특별자치도 홍천군 내촌면 동창로 165","lat":37.7846587811,"lng":128.1463418503,"sourceModified":"20251105112918","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"127505","type":"12","name":"삼척공양왕릉","address":"강원특별자치도 삼척시 근덕면 궁촌리","lat":37.3262832875,"lng":129.2663494624,"sourceModified":"20251104150222","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
-{"id":"127842","type":"12","name":"몰운대(정선)","address":"강원특별자치도 정선군 화암면 약수길 1330","lat":37.3181559522,"lng":128.8117487099,"sourceModified":"20251023143000","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"3532403","type":"12","name":"산계리3층석탑","address":"강원특별자치도 강릉시 옥계면 석화동굴길 238","lat":37.5749561892,"lng":128.9182230117,"sourceModified":"20251023143000","hours":"","closed":"","source":"한국관광공사 TourAPI KorService2"},
 {"id":"3541047","type":"12","name":"주문진 관광안내센터","address":"강원특별자치도 강릉시 주문진읍 해안로 1734","lat":37.8899819008,"lng":128.8285741418,"sourceModified":"20250919092114","hours":"09:00~18:00","closed":"","source":"한국관광공사 TourAPI KorService2"},
 {"id":"125802","type":"12","name":"소양호(춘천)","address":"강원특별자치도 춘천시 신북읍 유포리","lat":37.9451423519,"lng":127.8218442932,"sourceModified":"20250916193216","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
@@ -2233,6 +2233,7 @@
 {"id":"2761794","type":"28","name":"하얀여울","address":"강원특별자치도 영월군 무릉도원면 무릉법흥로 932","lat":37.3403377265,"lng":128.2806096352,"sourceModified":"20250103173743","hours":"","closed":"","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2757177","type":"28","name":"하늘빛계곡 캠핑장","address":"강원특별자치도 양양군 서면 설악로 1760","lat":38.0730049672,"lng":128.5356421985,"sourceModified":"20250103160301","hours":"","closed":"","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2734102","type":"28","name":"진밭골향기캠핑장","address":"강원특별자치도 원주시 문막읍 취병로 638-3","lat":37.3437722762,"lng":127.7714054511,"sourceModified":"20250102173352","hours":"","closed":"","source":"한국관광공사 TourAPI KorService2"},
+{"id":"2589656","type":"32","name":"파크로쉬 리조트앤웰니스(PARK ROCHE Resort&Wellness)","address":"강원특별자치도 정선군 북평면 중봉길 9-12","lat":37.474734091,"lng":128.6111506889,"sourceModified":"20261128013001","hours":"15:00","closed":"11:00","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2814151","type":"32","name":"스테이가진","address":"강원특별자치도 고성군 가진해변길 168","lat":38.3646120869,"lng":128.5068681727,"sourceModified":"20261127172757","hours":"15:00","closed":"11:00","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2907760","type":"32","name":"봄스테이","address":"강원특별자치도 춘천시 남춘로36번길 4 (효자동)","lat":37.8640592335,"lng":127.7318655579,"sourceModified":"20261127171156","hours":"16:00","closed":"11:00","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2907740","type":"32","name":"남이섬 설리조트","address":"강원특별자치도 춘천시 서백길 707-4","lat":37.7957967234,"lng":127.5822670122,"sourceModified":"20261127170520","hours":"15:00~22:00","closed":"11:00","source":"한국관광공사 TourAPI KorService2"},
@@ -2567,7 +2568,6 @@
 {"id":"2491622","type":"32","name":"힐리언스 선마을","address":"강원특별자치도 홍천군 종자산길 122","lat":37.650371342,"lng":127.630556517,"sourceModified":"20261111084802","hours":"15:00","closed":"11:00","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2531222","type":"32","name":"강릉오죽한옥마을","address":"강원특별자치도 강릉시 죽헌길 114 (죽헌동)","lat":37.7773330222,"lng":128.8779658728,"sourceModified":"20261111084802","hours":"15:00","closed":"11:00","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2533423","type":"32","name":"호텔여기어때 강릉경포점","address":"강원특별자치도 강릉시 해안로406번길 13-9 (강문동)","lat":37.7995195987,"lng":128.9127662017,"sourceModified":"20261111084802","hours":"15:00","closed":"11:00","source":"한국관광공사 TourAPI KorService2"},
-{"id":"2589656","type":"32","name":"파크로쉬 리조트앤웰니스(PARK ROCHE Resort&Wellness)","address":"강원특별자치도 정선군 북평면 중봉길 9-12","lat":37.4747608816,"lng":128.6111602982,"sourceModified":"20261111084802","hours":"15:00","closed":"11:00","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2603352","type":"32","name":"세인트존스 호텔","address":"강원특별자치도 강릉시 창해로 307 (강문동)","lat":37.7912800222,"lng":128.9209319237,"sourceModified":"20261111084802","hours":"16:00","closed":"11:00","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2637983","type":"32","name":"호텔메모리","address":"강원특별자치도 강릉시 주문진읍 주문로 51-1","lat":37.888456532,"lng":128.8252351566,"sourceModified":"20261111084802","hours":"12:00","closed":"12:00","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2651624","type":"32","name":"(주)강릉씨티호텔","address":"강원특별자치도 강릉시 교동광장로 112 (교동)","lat":37.7643270876,"lng":128.8767180964,"sourceModified":"20261111084802","hours":"15:00","closed":"11:00","source":"한국관광공사 TourAPI KorService2"},
