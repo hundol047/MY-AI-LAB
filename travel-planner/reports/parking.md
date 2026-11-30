@@ -1,6 +1,6 @@
 # 주차 정보 (한국관광공사 소개정보)
 
-생성: node scripts/bake-parking.mjs. 붙인 곳 302곳 (가능 280 · 불가 21 · 무료 40 · 유료 1)
+생성: node scripts/bake-parking.mjs. 붙인 곳 303곳 (가능 281 · 불가 21 · 무료 41 · 유료 1)
 
 - sutasa: 가능  — 가능
 - alpaca-world: 가능  — 가능 (250대)
@@ -9,6 +9,7 @@
 - garisan-forest: 가능  — 가능
 - hc-ginkgo: ?  — 개방기간 현장 주차 안내에 따라 이용
 - hc-hwaro: 가능  — 가능
+- vivaldi-ski: 가능 free — 무료
 - dutayeon: 가능  — 가능
 - yanggu-observatory: 가능  — 가능
 - parksookeun: 가능 free — 무료
@@ -307,7 +308,6 @@
 
 ## 못 붙인 곳
 
-- 비발디파크 스키월드: 소개정보를 받지 못함
 - 양구백자박물관: 주차 원문 비어 있음
 - 양구근현대사박물관: 주차 원문 비어 있음
 - 인제 산촌민속박물관: 주차 원문 비어 있음
