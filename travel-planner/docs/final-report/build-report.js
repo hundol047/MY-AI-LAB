@@ -151,31 +151,65 @@ pres.addSection({ title: "기획" });
 }
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "기획" });
-  kicker(s, "01 기획 · 시장 규모");
+  kicker(s, "01 기획 · 시장 규모 ① 누가 쓰나");
   s.addText("국민 3명 중 1명이 교통약자", { placeholder: "title" });
-  // 큰 원: 교통약자, 안의 두 원: 고령자·장애인
-  s.addShape(pres.shapes.OVAL, { x: 0.75, y: 1.55, w: 5.2, h: 5.2, fill: { color: "EEF1FB" }, line: { color: "D5DBEC", width: 1 } });
-  tb(s, "교통약자", { x: 0.75, y: 1.95, w: 5.2, h: 0.4, fontSize: 16, bold: true, color: C.accent1, align: "center" });
-  s.addText([{ text: "1,613", options: { fontSize: 44, bold: true, color: C.text2 } }, { text: "만 명", options: { fontSize: 18, bold: true, color: C.accent6 } }], { isTextBox: true, x: 0.75, y: 2.35, w: 5.2, h: 0.8, margin: 0, align: "center", valign: "middle" });
-  tb(s, "전체 인구의 31.5%", { x: 0.75, y: 3.12, w: 5.2, h: 0.35, fontSize: 14, color: C.accent6, align: "center" });
-  s.addShape(pres.shapes.OVAL, { x: 1.25, y: 3.6, w: 2.45, h: 2.45, fill: { color: C.accent1 }, line: { color: C.accent1 } });
-  tb(s, "65세 이상", { x: 1.25, y: 4.05, w: 2.45, h: 0.35, fontSize: 14, color: "DCE2F5", align: "center" });
-  tb(s, "1,084만", { x: 1.25, y: 4.42, w: 2.45, h: 0.6, fontSize: 28, bold: true, color: C.background1, align: "center" });
-  tb(s, "명", { x: 1.25, y: 5.0, w: 2.45, h: 0.35, fontSize: 14, color: "DCE2F5", align: "center" });
-  s.addShape(pres.shapes.OVAL, { x: 3.55, y: 3.85, w: 2.0, h: 2.0, fill: { color: C.accent2 }, line: { color: C.accent2 } });
-  tb(s, "등록장애인", { x: 3.55, y: 4.22, w: 2.0, h: 0.35, fontSize: 13, color: "FFF1EA", align: "center" });
-  tb(s, "263만", { x: 3.55, y: 4.57, w: 2.0, h: 0.55, fontSize: 24, bold: true, color: C.background1, align: "center" });
-  tb(s, "명", { x: 3.55, y: 5.1, w: 2.0, h: 0.35, fontSize: 13, color: "FFF1EA", align: "center" });
-  const why = [["FaPersonCane", "초고령사회 진입", "2024년 12월 65세 이상이 인구의 20%를 넘었고, 2025년 말 1,084만 명으로 한 해에 58만 명 늘었습니다"], ["FaArrowTrendUp", "교통약자는 해마다 늘어난다", "2021년 1,551만 명 → 2024년 1,613만 명. 등록장애인도 절반 이상(55.3%)이 65세 이상입니다"], ["FaMountainSun", "강원은 국내 대표 여행지", "강릉 한 곳에만 2024년 국내 관광객 3,300만 명이 찾았습니다"]];
-  for (const [i, [ic, h, d]] of why.entries()) {
-    const y = 1.6 + i * 1.55;
-    whiteCard(s, 6.55, y, 6.15, 1.38);
-    await badge(s, 6.8, y + 0.32, 0.72, ic, i === 2 ? C.accent2 : C.accent1);
-    tb(s, h, { x: 7.75, y: y + 0.18, w: 4.8, h: 0.4, fontSize: 17, bold: true, color: C.text2 });
-    tb(s, d, { x: 7.75, y: y + 0.6, w: 4.8, h: 0.7, fontSize: 13 });
+  const T = 1.6, B = 6.7, D0 = B - T; // 원과 카드의 위·아래 기준선
+  const cx = 0.7 + D0 / 2, cy = T + D0 / 2;
+  s.addShape(pres.shapes.OVAL, { x: 0.7, y: T, w: D0, h: D0, fill: { color: "EEF1FB" }, line: { color: "D5DBEC", width: 1 } });
+  s.addText([
+    { text: "교통약자", options: { fontSize: 16, bold: true, color: C.accent1, breakLine: true } },
+    { text: "1,613", options: { fontSize: 44, bold: true, color: C.text2 } }, { text: "만 명", options: { fontSize: 18, bold: true, color: C.accent6, breakLine: true } },
+    { text: "전체 인구의 31.5%", options: { fontSize: 14, color: C.accent6 } },
+  ], { isTextBox: true, x: 0.7, y: T + 0.45, w: D0, h: 1.75, margin: 0, align: "center", valign: "middle" });
+  const inner = [[cx - 1.05, 2.3, C.accent1, "65세 이상", "1,084만 명", "DCE2F5", 26], [cx + 1.15, 1.9, C.accent2, "등록장애인", "263만 명", "FFF1EA", 22]];
+  for (const [ix, d, col, lab, num, sub, fs] of inner) {
+    const y = cy + 0.85 - d / 2;
+    s.addShape(pres.shapes.OVAL, { x: ix - d / 2, y, w: d, h: d, fill: { color: col }, line: { color: C.background1, width: 2 } });
+    s.addText([{ text: lab, options: { fontSize: 13, color: sub, breakLine: true } }, { text: num, options: { fontSize: fs, bold: true, color: C.background1 } }],
+      { isTextBox: true, x: ix - d / 2, y, w: d, h: d, margin: 0, align: "center", valign: "middle" });
   }
-  tb(s, "출처: 국토교통부 2024년도 교통약자 이동편의 실태조사(2025.11) · 행정안전부 주민등록 인구통계(2024.12, 2025년 말) · 보건복지부 2024년 등록장애인 현황 · 한국관광 데이터랩(강릉시 발표)", { x: 0.65, y: 6.78, w: 12.05, h: 0.25, fontSize: 9, color: C.accent6 });
-  s.addNotes("교통약자는 1,613만 명으로 국민의 31.5%입니다. 초고령사회에 들어서며 해마다 늘고 있고, 강원은 국내 대표 여행지라 무장애 여행 정보의 수요가 큽니다.");
+  const why = [["FaPersonCane", "초고령사회 진입", "2024년 12월 65세 이상이 인구의 20%를 넘었고, 2025년 말 1,084만 명으로 한 해에 58만 명 늘었습니다"], ["FaArrowTrendUp", "교통약자는 해마다 늘어난다", "2021년 1,551만 명 → 2024년 1,613만 명. 등록장애인도 절반 이상(55.3%)이 65세 이상입니다"], ["FaMountainSun", "강원은 국내 대표 여행지", "숙박여행 2,369만 회로 전국 1위, 여행 지출은 제주에 이어 전국 2위 (2025)"]];
+  const ch = (D0 - 0.2 * 2) / 3;
+  for (const [i, [ic, h, d]] of why.entries()) {
+    const y = T + i * (ch + 0.2);
+    whiteCard(s, 6.55, y, 6.15, ch);
+    await badge(s, 6.8, y + (ch - 0.72) / 2, 0.72, ic, i === 2 ? C.accent2 : C.accent1);
+    s.addText([{ text: h, options: { fontSize: 17, bold: true, color: C.text2, breakLine: true } }, { text: d, options: { fontSize: 13, color: C.text1 } }],
+      { isTextBox: true, x: 7.75, y: y + 0.12, w: 4.75, h: ch - 0.24, margin: 0, valign: "middle", paraSpaceBefore: 2 });
+  }
+  tb(s, "출처: 국토교통부 2024년도 교통약자 이동편의 실태조사(2025.11) · 행정안전부 주민등록 인구통계 · 보건복지부 2024년 등록장애인 현황 · 문화체육관광부 2025년 국민여행조사", { x: 0.65, y: 6.8, w: 12.05, h: 0.22, fontSize: 9, color: C.accent6 });
+  s.addNotes("교통약자는 1,613만 명으로 국민의 31.5%입니다. 초고령사회에 들어서며 해마다 늘고 있고, 강원은 숙박여행 전국 1위인 대표 여행지입니다.");
+}
+{
+  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "기획" });
+  kicker(s, "01 기획 · 시장 규모 ② 얼마나 큰가");
+  s.addText("교통약자 국내 여행 시장 약 12조 원", { placeholder: "title" });
+  const T = 1.6, B = 6.6, D0 = B - T, X0 = 0.7;
+  const circ = [[D0, "EEF1FB", C.accent1, "TAM", "12조 4,400억"], [D0 * 0.64, C.accent1, C.background1, "SAM", "5,618억"], [D0 * 0.3, C.accent2, C.background1, "SOM", "56억"]];
+  for (const [d, fill, col, tag, amt] of circ) {
+    const x = X0 + (D0 - d) / 2, y = B - d;
+    s.addShape(pres.shapes.OVAL, { x, y, w: d, h: d, fill: { color: fill }, line: { color: tag === "TAM" ? "D5DBEC" : C.background1, width: tag === "TAM" ? 1 : 2 } });
+    const isSom = tag === "SOM";
+    s.addText([{ text: tag, options: { fontSize: isSom ? 12 : 14, bold: true, color: tag === "TAM" ? C.accent2 : (isSom ? "FFF1EA" : C.accent5), breakLine: true } }, { text: amt + " 원", options: { fontSize: isSom ? 18 : (tag === "TAM" ? 28 : 24), bold: true, color: col } }],
+      { isTextBox: true, x, y: isSom ? y : y + d * 0.1, w: d, h: isSom ? d : d * (tag === "TAM" ? 0.26 : 0.4), margin: 0, align: "center", valign: "middle" });
+  }
+  const rows = [
+    ["TAM", "전체 시장", "교통약자 국내 여행 지출", "12조 4,400억 원", "국내 여행 지출 39.5조 원 × 교통약자 31.5%", "EEF1FB", C.accent1],
+    ["SAM", "유효 시장", "교통약자 강원 여행 지출", "5,618억 원", "강원 관광소비액 1조 7,834억 원 × 31.5%", C.accent1, C.background1],
+    ["SOM", "목표 시장", "보폭이 3년 안에 연결할 여행 지출", "56억 원", "유효 시장의 1% 목표 (숙소·입장권 제휴)", C.accent2, C.background1],
+  ];
+  const rh = (D0 - 0.2 * 2) / 3;
+  rows.forEach(([tag, kind, h, amt, f, fill, col], i) => {
+    const y = T + i * (rh + 0.2);
+    whiteCard(s, 6.55, y, 6.15, rh);
+    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 6.8, y: y + (rh - 0.9) / 2, w: 1.15, h: 0.9, rectRadius: 0.12, fill: { color: fill }, line: { color: fill } });
+    s.addText([{ text: tag, options: { fontSize: 18, bold: true, color: col, breakLine: true } }, { text: kind, options: { fontSize: 11, color: col } }],
+      { isTextBox: true, x: 6.8, y: y + (rh - 0.9) / 2, w: 1.15, h: 0.9, margin: 0, align: "center", valign: "middle" });
+    s.addText([{ text: h, options: { fontSize: 13, color: C.accent6, breakLine: true } }, { text: amt, options: { fontSize: 24, bold: true, color: C.text2, breakLine: true } }, { text: f, options: { fontSize: 11, color: C.text1 } }],
+      { isTextBox: true, x: 8.2, y: y + 0.1, w: 4.35, h: rh - 0.2, margin: 0, valign: "middle" });
+  });
+  tb(s, "출처: 문체부 2025 국민여행조사 · 강원특별자치도 2025 관광소비액 · 국토부 교통약자 비율. 교통약자 지출 비중을 인구 비율과 같다고 본 추정, SOM은 목표 가정", { x: 0.65, y: 6.75, w: 12.05, h: 0.22, fontSize: 9, color: C.accent6 });
+  s.addNotes("교통약자 국내 여행 시장은 약 12조 4천억 원, 그중 강원은 약 5,600억 원으로 추정됩니다. 보폭은 3년 안에 그 1%인 약 56억 원 규모의 여행을 숙소·입장권 제휴로 연결하는 것을 목표로 합니다. 교통약자의 여행 지출 비중을 인구 비율과 같다고 본 추정입니다.");
 }
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "기획" });
@@ -184,9 +218,10 @@ pres.addSection({ title: "기획" });
   tb(s, "계획 목표", { x: 0.65, y: 1.7, w: 6, h: 0.4, fontSize: 18, bold: true, color: C.accent1 });
   const goals = ["말하거나 5개만 고르면 운영시간·휴무·이동시간이 맞는 일정", "휠체어·걷기 힘듦·유모차에 맞춰 오래 걷는 곳·계단 빼기", "가기 전에 3D로 경사·계단·화장실 미리 보기", "현장에서는 내 위치를 따라가며 안내", "로그인 없이, 개인정보는 기기 안에만"];
   for (const [i, g] of goals.entries()) {
-    const y = 2.25 + i * 0.82;
-    s.addImage({ data: await icon("FaCircleCheck", H.accent3), x: 0.7, y: y + 0.05, w: 0.34, h: 0.34 });
-    tb(s, g, { x: 1.2, y, w: 5.6, h: 0.7, fontSize: 15 });
+    const y = 2.3 + i * 0.9;
+    whiteCard(s, 0.65, y, 6.3, 0.75);
+    s.addImage({ data: await icon("FaCircleCheck", H.accent3), x: 0.85, y: y + 0.2, w: 0.36, h: 0.36 });
+    tb(s, g, { x: 1.4, y: y + 0.05, w: 5.4, h: 0.65, fontSize: 15, valign: "middle" });
   }
   card(s, 7.3, 1.7, 5.4, 4.95, "0F1B3D");
   tb(s, "모든 정보에 붙이는 확인 수준", { x: 7.65, y: 1.95, w: 4.8, h: 0.4, fontSize: 16, bold: true, color: C.background1 });
