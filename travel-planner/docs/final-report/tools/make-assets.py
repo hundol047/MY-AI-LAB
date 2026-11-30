@@ -36,7 +36,7 @@ def dark_bg(name, sun_x, sun_y, sun_r, base):
 
 dark_bg("bg-cover.jpg", 1980, 820, 150, 1050)
 dark_bg("bg-section.jpg", 2250, 980, 95, 1200)
-dark_bg("bg-close.jpg", 1333, 900, 130, 1130)
+dark_bg("bg-close.jpg", 2200, 1010, 110, 1130)
 
 def phone(src, name, scale=0.5):
     im = Image.open(src).convert("RGB")

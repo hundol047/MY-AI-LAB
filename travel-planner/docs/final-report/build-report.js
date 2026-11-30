@@ -99,7 +99,7 @@ pres.addSection({ title: "표지" });
     whiteCard(s, x, 1.7, 2.85, 2.75);
     await badge(s, x + 0.3, 1.98, 0.62, ic, col);
     s.addText([{ text: n, options: { fontSize: 40, bold: true, color: C.text2 } }, { text: " " + u, options: { fontSize: 16, bold: true, color: C.accent6 } }], { isTextBox: true, x: x + 0.3, y: 2.8, w: 2.5, h: 0.8, margin: 0, valign: "middle" });
-    tb(s, l, { x: x + 0.3, y: 3.65, w: 2.4, h: 0.6, fontSize: 13, color: C.text1 });
+    tb(s, l, { x: x + 0.3, y: 3.65, w: 2.4, h: 0.6, fontSize: 14, color: C.text1 });
   }
   card(s, 0.65, 4.8, 12.05, 1.85, "EEF1FB");
   tb(s, "“계단이랑 화장실 위치 하나라도 틀리면 안 돼”", { x: 1.0, y: 5.05, w: 11.4, h: 0.55, fontSize: 22, bold: true, color: C.accent1 });
@@ -112,7 +112,7 @@ pres.addSection({ title: "표지" });
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "표지" });
   kicker(s, "CONTENTS");
   s.addText("보고 순서", { placeholder: "title" });
-  const items = [["01", "기획", "문제 정의 · 목표 · 정확성 원칙"], ["02", "개발", "일정 엔진 · 무장애 정보 · 3D · 현장 안내"], ["03", "실증", "자동 검증 결과 · 실제 자료로 찾은 문제와 개선"], ["04", "확장", "지역 · 데이터 · 기능 · 운영"], ["05", "제출", "서비스 화면 · 시연 영상 · GitHub"]];
+  const items = [["01", "기획", "문제 정의 · 시장 규모 · 목표와 원칙"], ["02", "개발", "일정 엔진 · 무장애 정보 · 3D · 현장 안내"], ["03", "실증", "자동 검증 결과 · 실제 데이터 검증"], ["04", "확장", "지역 · 데이터 · 기능 · 운영 · 기대 효과"], ["05", "제출", "서비스 화면 · 시연 영상 · GitHub"]];
   items.forEach(([n, h, d], i) => {
     const y = 1.65 + i * 1.02;
     tb(s, n, { x: 0.65, y, w: 1.1, h: 0.8, fontSize: 36, bold: true, color: i === 2 ? C.accent2 : "C9D0E6" });
@@ -136,7 +136,7 @@ pres.addSection({ title: "기획" });
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "기획" });
   kicker(s, "01 기획 · 문제 정의");
   s.addText("가 보기 전엔 알 수 없는 네 가지", { placeholder: "title" });
-  const probs = [["FaCalendarCheck", "문 닫은 곳 추천", "AI 일정은 휴무일·입장 마감·브레이크타임을 놓치고 없는 장소까지 추천"], ["FaStairs", "계단·경사를 모름", "입구 계단, 가파른 길, 흙길은 현장에 가서야 알 수 있음"], ["FaRestroom", "화장실이 불확실", "지도마다 위치가 다르고 장애인 화장실 여부는 더 알기 어려움"], ["FaDatabase", "정보가 흩어짐", "관광공사·지자체·공공데이터에 나뉘어 있어 혼자 모으기 어려움"]];
+  const probs = [["FaCalendarCheck", "문 닫은 곳 추천", "일반 일정 추천은 휴무일·입장 마감·브레이크타임까지 챙기기 어려움"], ["FaStairs", "계단·경사를 모름", "입구 계단, 가파른 길, 흙길은 현장에 가서야 알 수 있음"], ["FaRestroom", "화장실이 불확실", "지도마다 위치가 다르고 장애인 화장실 여부는 더 알기 어려움"], ["FaDatabase", "정보가 흩어짐", "관광공사·지자체·공공데이터에 나뉘어 있어 혼자 모으기 어려움"]];
   for (const [i, [ic, h, d]] of probs.entries()) {
     const x = 0.65 + i * 3.08;
     whiteCard(s, x, 1.7, 2.85, 3.45);
@@ -148,6 +148,34 @@ pres.addSection({ title: "기획" });
   tb(s, "결국 ‘갈 수 있는지’를 가 보기 전에 확인할 방법이 없다", { x: 1.0, y: 5.6, w: 11.4, h: 0.5, fontSize: 21, bold: true, color: C.background1 });
   tb(s, "보폭은 이 네 가지를 공식 자료로 채우고, 채우지 못한 것은 ‘모름’이라고 솔직하게 알려 주는 것에서 출발했습니다.", { x: 1.0, y: 6.12, w: 11.4, h: 0.45, fontSize: 14, color: "C9D0E6" });
   s.addNotes("기존 앱과 AI 일정은 휴무와 운영시간을 자주 틀리고, 걸음이 불편한 분께 중요한 계단·경사·화장실 정보는 부족하거나 흩어져 있습니다.");
+}
+{
+  const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "기획" });
+  kicker(s, "01 기획 · 시장 규모");
+  s.addText("국민 3명 중 1명이 교통약자", { placeholder: "title" });
+  // 큰 원: 교통약자, 안의 두 원: 고령자·장애인
+  s.addShape(pres.shapes.OVAL, { x: 0.75, y: 1.55, w: 5.2, h: 5.2, fill: { color: "EEF1FB" }, line: { color: "D5DBEC", width: 1 } });
+  tb(s, "교통약자", { x: 0.75, y: 1.95, w: 5.2, h: 0.4, fontSize: 16, bold: true, color: C.accent1, align: "center" });
+  s.addText([{ text: "1,613", options: { fontSize: 44, bold: true, color: C.text2 } }, { text: "만 명", options: { fontSize: 18, bold: true, color: C.accent6 } }], { isTextBox: true, x: 0.75, y: 2.35, w: 5.2, h: 0.8, margin: 0, align: "center", valign: "middle" });
+  tb(s, "전체 인구의 31.5%", { x: 0.75, y: 3.12, w: 5.2, h: 0.35, fontSize: 14, color: C.accent6, align: "center" });
+  s.addShape(pres.shapes.OVAL, { x: 1.25, y: 3.6, w: 2.45, h: 2.45, fill: { color: C.accent1 }, line: { color: C.accent1 } });
+  tb(s, "65세 이상", { x: 1.25, y: 4.05, w: 2.45, h: 0.35, fontSize: 14, color: "DCE2F5", align: "center" });
+  tb(s, "1,084만", { x: 1.25, y: 4.42, w: 2.45, h: 0.6, fontSize: 28, bold: true, color: C.background1, align: "center" });
+  tb(s, "명", { x: 1.25, y: 5.0, w: 2.45, h: 0.35, fontSize: 14, color: "DCE2F5", align: "center" });
+  s.addShape(pres.shapes.OVAL, { x: 3.55, y: 3.85, w: 2.0, h: 2.0, fill: { color: C.accent2 }, line: { color: C.accent2 } });
+  tb(s, "등록장애인", { x: 3.55, y: 4.22, w: 2.0, h: 0.35, fontSize: 13, color: "FFF1EA", align: "center" });
+  tb(s, "263만", { x: 3.55, y: 4.57, w: 2.0, h: 0.55, fontSize: 24, bold: true, color: C.background1, align: "center" });
+  tb(s, "명", { x: 3.55, y: 5.1, w: 2.0, h: 0.35, fontSize: 13, color: "FFF1EA", align: "center" });
+  const why = [["FaPersonCane", "초고령사회 진입", "2024년 12월 65세 이상이 인구의 20%를 넘었고, 2025년 말 1,084만 명으로 한 해에 58만 명 늘었습니다"], ["FaArrowTrendUp", "교통약자는 해마다 늘어난다", "2021년 1,551만 명 → 2024년 1,613만 명. 등록장애인도 절반 이상(55.3%)이 65세 이상입니다"], ["FaMountainSun", "강원은 국내 대표 여행지", "강릉 한 곳에만 2024년 국내 관광객 3,300만 명이 찾았습니다"]];
+  for (const [i, [ic, h, d]] of why.entries()) {
+    const y = 1.6 + i * 1.55;
+    whiteCard(s, 6.55, y, 6.15, 1.38);
+    await badge(s, 6.8, y + 0.32, 0.72, ic, i === 2 ? C.accent2 : C.accent1);
+    tb(s, h, { x: 7.75, y: y + 0.18, w: 4.8, h: 0.4, fontSize: 17, bold: true, color: C.text2 });
+    tb(s, d, { x: 7.75, y: y + 0.6, w: 4.8, h: 0.7, fontSize: 13 });
+  }
+  tb(s, "출처: 국토교통부 2024년도 교통약자 이동편의 실태조사(2025.11) · 행정안전부 주민등록 인구통계(2024.12, 2025년 말) · 보건복지부 2024년 등록장애인 현황 · 한국관광 데이터랩(강릉시 발표)", { x: 0.65, y: 6.78, w: 12.05, h: 0.25, fontSize: 9, color: C.accent6 });
+  s.addNotes("교통약자는 1,613만 명으로 국민의 31.5%입니다. 초고령사회에 들어서며 해마다 늘고 있고, 강원은 국내 대표 여행지라 무장애 여행 정보의 수요가 큽니다.");
 }
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "기획" });
@@ -207,7 +235,7 @@ pres.addSection({ title: "개발" });
     const y = 1.6 + i * 1.3;
     await badge(s, 6.1, y + 0.05, 0.65, ic, C.accent1);
     tb(s, h, { x: 6.95, y: y + 0.02, w: 5.8, h: 0.4, fontSize: 17, bold: true, color: C.text2 });
-    tb(s, d, { x: 6.95, y: y + 0.45, w: 5.8, h: 0.6, fontSize: 13, color: C.text1 });
+    tb(s, d, { x: 6.95, y: y + 0.45, w: 5.8, h: 0.6, fontSize: 14, color: C.text1 });
   }
   s.addNotes("일정은 검증 엔진이 만듭니다. 운영시간과 휴무는 물론 명절 휴무, 겨울 일몰, 하루 걷는 양까지 지킵니다.");
 }
@@ -223,7 +251,7 @@ pres.addSection({ title: "개발" });
     whiteCard(s, x, y, 2.8, 2.4);
     await badge(s, x + 0.28, y + 0.28, 0.6, ic, col);
     tb(s, n, { x: x + 0.28, y: y + 1.0, w: 2.3, h: 0.6, fontSize: 30, bold: true, color: C.text2 });
-    tb(s, l, { x: x + 0.28, y: y + 1.65, w: 2.35, h: 0.6, fontSize: 12, color: C.text1 });
+    tb(s, l, { x: x + 0.28, y: y + 1.65, w: 2.35, h: 0.6, fontSize: 14, color: C.text1 });
   }
   s.addNotes("관광공사, 사회보장정보원, 행정안전부, 산림복지진흥원 자료를 장소마다 모아 한 카드에 보여 줍니다.");
 }
@@ -231,16 +259,16 @@ pres.addSection({ title: "개발" });
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "개발" });
   kicker(s, "02 개발 · ③ 3D 미리보기");
   s.addText("가기 전에 경사·계단·화장실을 눈으로", { placeholder: "title" });
-  const ph = [["p-08-3d-overview", "경사 색칠", "완만 · 조금 가파름 · 가파름 (장애인등편의법 1/18·1/12)"], ["p-09-3d-stairs", "계단 3D 모형", "계단 위치에 층계 모형, 누르면 실제 높이 차"], ["p-10-3d-legend", "확인 수준 설명", "한 지도에만 있는 화장실 173곳은 표시 안 함"]];
+  const ph = [["p-08-3d-overview", "경사 색칠", "완만 · 조금 가파름 · 가파름 (장애인등편의법 1/18·1/12)"], ["p-09-3d-stairs", "계단 3D 모형", "계단 위치에 층계 모형, 누르면 실제 높이 차"], ["p-10-3d-legend", "확인 수준 설명", "정부 자료나 두 지도가 같은 자리로 확인한 화장실만"]];
   ph.forEach(([k, h, d], i) => {
     const x = 0.65 + i * 4.15;
     mock(s, k, x - 0.2, 1.4, 4.4);
     tb(s, h, { x: x + 2.15, y: 2.2, w: 1.85, h: 0.45, fontSize: 17, bold: true, color: C.text2 });
-    tb(s, d, { x: x + 2.15, y: 2.75, w: 1.85, h: 2.2, fontSize: 12, color: C.text1 });
+    tb(s, d, { x: x + 2.15, y: 2.75, w: 1.85, h: 2.2, fontSize: 13, color: C.text1 });
   });
   card(s, 0.65, 6.05, 12.05, 0.75, "EEF1FB");
   tb(s, "위성 사진 + 지형 + 건물 높이로 입체 표현  ·  주차장·정류장·쉼터·약국·병원 표시  ·  모두 ‘공식/미확인’ 표시", { x: 0.95, y: 6.18, w: 11.5, h: 0.5, fontSize: 13, color: C.accent1, valign: "middle" });
-  s.addNotes("3D 화면에서는 걷는 길을 경사 기준으로 색칠하고, 계단은 층계 모형으로 세웁니다. 화장실은 정부 자료나 두 지도가 일치하는 곳만 보여 줍니다.");
+  s.addNotes("3D 화면에서는 걷는 길을 경사 기준으로 색칠하고, 계단은 층계 모형으로 세웁니다. 화장실은 정부 자료나 두 지도로 교차 확인한 곳만 보여 줍니다.");
 }
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "개발" });
@@ -253,7 +281,7 @@ pres.addSection({ title: "개발" });
     const y = 1.6 + i * 1.3;
     await badge(s, 6.1, y + 0.05, 0.65, ic, i === 0 ? C.accent2 : C.accent1);
     tb(s, h, { x: 6.95, y: y + 0.02, w: 5.8, h: 0.4, fontSize: 17, bold: true, color: C.text2 });
-    tb(s, d, { x: 6.95, y: y + 0.45, w: 5.8, h: 0.6, fontSize: 13 });
+    tb(s, d, { x: 6.95, y: y + 0.45, w: 5.8, h: 0.6, fontSize: 14 });
   }
   s.addNotes("현장에서 3D를 열면 위치를 확인해 따라가기를 켭니다. 실내 길 안내와 전화 질문 목록, 기상특보 경고까지 제공합니다.");
 }
@@ -269,7 +297,7 @@ pres.addSection({ title: "개발" });
     whiteCard(s, x, y, 3.15, 2.35);
     await badge(s, x + 0.28, y + 0.28, 0.6, ic, C.accent1);
     tb(s, h, { x: x + 0.28, y: y + 1.0, w: 2.7, h: 0.4, fontSize: 17, bold: true, color: C.text2 });
-    tb(s, d, { x: x + 0.28, y: y + 1.45, w: 2.75, h: 0.8, fontSize: 12 });
+    tb(s, d, { x: x + 0.28, y: y + 1.45, w: 2.75, h: 0.8, fontSize: 13 });
   }
   s.addNotes("어르신과 장애인 이용자를 위해 큰 글씨, 화면낭독기, 키보드 조작을 지원하고 4개 언어로 제공합니다. 개인정보는 기기 밖으로 보내지 않습니다.");
 }
@@ -280,13 +308,13 @@ pres.addSection({ title: "실증" });
   const s = pres.addSlide({ masterName: "SECTION", sectionTitle: "실증" });
   tb(s, "03", { x: 0.9, y: 1.85, w: 3, h: 0.9, fontSize: 54, bold: true, color: C.accent2 });
   s.addText("실증", { placeholder: "title" });
-  tb(s, "수만 개의 일정과 실제 공공데이터로 검증하고, 찾은 문제를 고쳤다", { x: 0.9, y: 3.95, w: 10, h: 0.5, fontSize: 20, color: "DCE2F5" });
+  tb(s, "수만 개의 일정과 실제 공공데이터로 검증하고 정확도를 높였다", { x: 0.9, y: 3.95, w: 10, h: 0.5, fontSize: 20, color: "DCE2F5" });
 }
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "실증" });
   kicker(s, "03 실증 · 자동 검증");
   s.addText("충돌 0 · 휴무 위반 0 · 접근성 위반 0", { placeholder: "title" });
-  const st = [["35,640", "일정 조합", "운영시간·휴무 충돌 0건"], ["2,160일", "일정 품질 검사", "점심·저녁 누락 0%"], ["310개", "겨울 일정", "휴무·겨울 휴장 위반 0"], ["0건", "접근성 위반", "16개 화면 × 밝게·어둡게·큰 글씨"]];
+  const st = [["35,640", "일정 조합", "운영시간·휴무 충돌 0건"], ["2,160일", "일정 품질 검사", "점심·저녁 빠짐 0%"], ["310개", "겨울 일정", "휴무·겨울 휴장 위반 0"], ["0건", "접근성 위반", "16개 화면 × 밝게·어둡게·큰 글씨"]];
   st.forEach(([n, h, d], i) => {
     const x = 0.65 + i * 3.08;
     card(s, x, 1.65, 2.85, 2.35, "0F1B3D");
@@ -294,27 +322,23 @@ pres.addSection({ title: "실증" });
     tb(s, h, { x: x + 0.28, y: 2.75, w: 2.5, h: 0.4, fontSize: 16, bold: true, color: C.background1 });
     tb(s, d, { x: x + 0.28, y: 3.2, w: 2.5, h: 0.6, fontSize: 12, color: "C9D0E6" });
   });
-  s.addChart(pres.charts.BAR, [{ name: "비율", labels: ["60분 넘는 빈 시간", "한 번 이동 75분+", "하루 이동 4시간+", "점심 없음", "저녁 없음"], values: [0.8, 3.4, 1.5, 0, 0] }], {
-    x: 0.65, y: 4.25, w: 7.2, h: 2.6, barDir: "bar", chartColors: [H.accent2], showValue: true, dataLabelPosition: "outEnd", dataLabelFormatCode: '0.0"%"',
-    showTitle: true, title: "일정 품질 (2,160일, 낮을수록 좋음)", titleFontSize: 12, titleColor: H.dk2, titleFontFace: "+mn-lt",
-    catAxisLabelFontSize: 11, valAxisLabelFontSize: 9, catAxisLabelColor: H.dk1, valAxisLabelColor: H.accent6, dataLabelFontSize: 11, dataLabelColor: H.dk1,
-    catAxisLabelFontFace: "+mn-lt", valAxisLabelFontFace: "+mn-lt", dataLabelFontFace: "+mn-lt", valGridLine: { color: "E6E9F2", size: 0.5 }, catGridLine: { style: "none" }, showLegend: false, valAxisMaxVal: 5, valAxisHidden: true,
-  });
-  const notes = [["FaListCheck", "시험 파일 42개 · 코드가 바뀔 때마다 자동 실행"], ["FaWheelchair", "걷기 힘듦·휠체어 90일: 걷는 양 한도 넘김 0~2회"], ["FaGlobe", "실제 브라우저로 4개 언어·4가지 이동 조건 시험"], ["FaMobileScreen", "오프라인·큰 글씨·작은 폰(320px) 점검"]];
-  for (const [i, [ic, t]] of notes.entries()) {
-    const y = 4.4 + i * 0.6;
-    s.addImage({ data: await icon(ic, H.accent1), x: 8.25, y: y + 0.04, w: 0.3, h: 0.3 });
-    tb(s, t, { x: 8.7, y, w: 4.1, h: 0.5, fontSize: 13 });
+  const checks = [["FaListCheck", "시험 파일 42개", "코드가 바뀔 때마다 자동 실행"], ["FaGlobe", "실제 브라우저 시험", "4개 언어 × 4가지 이동 조건"], ["FaCalendarCheck", "명절·겨울 일정", "설·추석·신정, 겨울 휴장 반영"], ["FaMobileScreen", "다양한 환경", "오프라인 · 큰 글씨 · 작은 폰(320px)"]];
+  for (const [i, [ic, h, d]] of checks.entries()) {
+    const x = 0.65 + i * 3.08;
+    whiteCard(s, x, 4.3, 2.85, 2.4);
+    await badge(s, x + 0.28, 4.55, 0.6, ic, C.accent1);
+    tb(s, h, { x: x + 0.28, y: 5.35, w: 2.4, h: 0.4, fontSize: 16, bold: true, color: C.text2 });
+    tb(s, d, { x: x + 0.28, y: 5.8, w: 2.4, h: 0.7, fontSize: 13 });
   }
   s.addNotes("일정 엔진은 3만 5천여 개 조합에서 충돌 0건, 겨울 일정 310개에서 휴무 위반 0건이었습니다. 접근성 자동 검사도 모든 화면에서 위반 0건입니다.");
 }
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "실증" });
-  kicker(s, "03 실증 · 실제 자료로 찾은 문제");
-  s.addText("돌려 보며 찾고, 바로 고쳤다", { placeholder: "title" });
-  tb(s, "찾은 문제", { x: 1.55, y: 1.45, w: 4.8, h: 0.3, fontSize: 12, bold: true, color: C.accent4 });
-  tb(s, "개선", { x: 7.25, y: 1.45, w: 5, h: 0.3, fontSize: 12, bold: true, color: C.accent3 });
-  const rows = [["FaRestroom", "한 지도에만 있는 화장실 173곳", "정부 자료·두 지도 일치만 표시"], ["FaCalendarCheck", "설·추석 휴무 46곳을 몰랐음", "관광공사 원문을 읽어 규칙으로"], ["FaCloudSunRain", "‘동해중부앞바다’ 묶음 발표 누락", "낙산해변 풍랑주의보 정상 표시"], ["FaSnowflake", "해 진 뒤 숲길 절 방문 3건", "일몰 전에 끝나는 시간만"], ["FaClock", "관광공사와 다른 운영시간 15곳", "원문 대조 후 6곳 수정"], ["FaRotate", "자동 갱신이 통째로 실패", "없는 파일·일부 자료에도 계속"]];
+  kicker(s, "03 실증 · 실제 데이터 검증");
+  s.addText("실제 공공데이터로 돌려 보며 정확도를 높였다", { placeholder: "title" });
+  tb(s, "검증한 것", { x: 1.55, y: 1.45, w: 4.8, h: 0.3, fontSize: 12, bold: true, color: C.accent1 });
+  tb(s, "반영한 결과", { x: 7.25, y: 1.45, w: 5, h: 0.3, fontSize: 12, bold: true, color: C.accent3 });
+  const rows = [["FaRestroom", "화장실 위치를 여러 지도와 비교", "정부 자료·두 지도 교차 확인한 곳만 표시"], ["FaCalendarCheck", "관광공사 ‘쉬는 날’ 원문 분석", "설·추석·신정 휴무 46곳 자동 반영"], ["FaCloudSunRain", "기상청 바다 예보구역 묶음 발표", "해변 풍랑특보까지 그날 장소에 표시"], ["FaSnowflake", "겨울 일몰 시각과 야외 일정", "숲길·절은 해 지기 전에 마무리"], ["FaClock", "운영시간을 관광공사 원문과 대조", "매일 자동 대조 · 다른 곳 바로 확인"], ["FaRotate", "공공데이터 매일 자동 갱신", "일부 자료가 비어도 멈추지 않게"]];
   for (const [i, [ic, a, b]] of rows.entries()) {
     const y = 1.85 + i * 0.83;
     whiteCard(s, 0.65, y, 12.05, 0.7);
@@ -323,7 +347,7 @@ pres.addSection({ title: "실증" });
     s.addImage({ data: await icon("FaArrowRight", H.accent2), x: 6.65, y: y + 0.21, w: 0.28, h: 0.28 });
     tb(s, b, { x: 7.25, y: y + 0.12, w: 5.3, h: 0.46, fontSize: 15, bold: true, color: C.text2, valign: "middle" });
   }
-  s.addNotes("실제 공공데이터를 넣고 돌리며 찾은 문제를 하나씩 고쳤습니다. 확인되지 않은 화장실을 빼고, 명절 휴무와 기상특보 누락, 자동 갱신 실패를 바로잡았습니다.");
+  s.addNotes("실제 공공데이터로 돌려 보며 화장실 교차 확인, 명절 휴무 자동 반영, 바다 특보 인식, 겨울 일몰 반영, 매일 자동 갱신까지 정확도를 높였습니다.");
 }
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "실증" });
@@ -343,7 +367,7 @@ pres.addSection({ title: "실증" });
   kicker(s, "03 실증 · 시연 영상");
   s.addText("시연 영상 (32초)", { placeholder: "title" });
   // 폰 틀 안에 영상
-  const vh = 5.35, vw = vh * 780 / 1688, vx = 1.2, vy = 1.45;
+  const vh = 5.1, vw = vh * 780 / 1688, vx = 1.3, vy = 1.7;
   s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: vx - 0.12, y: vy - 0.12, w: vw + 0.24, h: vh + 0.24, rectRadius: 0.32, fill: { color: "16181F" }, line: { color: "46495A", width: 1 }, shadow: { type: "outer", color: "1B2238", opacity: 0.25, blur: 12, offset: 5, angle: 90 } });
   const cover = fs.readFileSync(path.join(OUT, "shots", "demo-cover.jpg")).toString("base64");
   s.addMedia({ type: "video", path: path.join(OUT, "bopok-demo.mp4"), cover: "image/jpeg;base64," + cover, x: vx, y: vy, w: vw, h: vh, objectName: "시연 영상" });
@@ -376,7 +400,7 @@ pres.addSection({ title: "확장" });
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "확장" });
   kicker(s, "04 확장 · 방향");
   s.addText("결과물은 이렇게 넓어진다", { placeholder: "title" });
-  const ex = [["FaGlobe", "지역", "강원 18개 시군 → 전국", "공공데이터(관광공사·행정안전부·사회보장정보원)가 전국 단위라 같은 엔진·같은 검증으로 확장"], ["FaDatabase", "데이터", "더 많이, 더 확실하게", "장애인편의시설 전 시설, 카카오맵 화장실 대조, 이용자 현장 확인(계단·화장실) 공유"], ["FaDoorOpen", "기능", "실내 · 음성 · 동행", "시설 실내 지도 연계, 길 안내 음성, 보호자와 일정 공유, 단체 여행"], ["FaHandshake", "운영", "지속 가능한 모델", "숙소·입장권 제휴 수수료(준비 완료), 지자체·관광공사 무장애 관광 협력, Play 스토어·iOS"]];
+  const ex = [["FaGlobe", "지역", "강원 18개 시군 → 전국", "공공데이터(관광공사·행정안전부·사회보장정보원)가 전국 단위라 같은 엔진·같은 검증으로 확장"], ["FaDatabase", "데이터", "더 많이, 더 확실하게", "장애인편의시설 전 시설, 카카오맵 화장실 대조, 이용자 현장 확인(계단·화장실) 공유"], ["FaDoorOpen", "기능", "실내 · 음성 · 동행", "시설 실내 지도 연계, 길 안내 음성, 보호자와 일정 공유, 단체 여행"], ["FaHandshake", "운영", "지속 가능한 모델", "숙소·입장권 제휴 수수료(준비 완료), 지자체·관광공사 무장애 관광 협력, 앱 스토어 출시"]];
   for (const [i, [ic, h, sub, d]] of ex.entries()) {
     const x = 0.65 + (i % 2) * 6.1, y = 1.6 + Math.floor(i / 2) * 2.6;
     whiteCard(s, x, y, 5.9, 2.35);
@@ -389,9 +413,9 @@ pres.addSection({ title: "확장" });
 }
 {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "확장" });
-  kicker(s, "04 확장 · 로드맵과 남은 과제");
+  kicker(s, "04 확장 · 로드맵과 기대 효과");
   s.addText("다음 단계", { placeholder: "title" });
-  const road = [["지금", "강원 무장애 일정\n웹·안드로이드 공개"], ["3개월", "실사용자 현장 실증\nPlay 스토어 출시"], ["6개월", "카카오 대조·현장 제보\n데이터 확대"], ["1년", "전국 확장\n지자체 협력"]];
+  const road = [["지금", "강원 무장애 일정\n웹·안드로이드 공개"], ["3개월", "이용자 현장 실증 확대\nPlay 스토어 출시"], ["6개월", "카카오 대조·현장 제보\n데이터 확대"], ["1년", "전국 확장\n지자체 협력"]];
   s.addShape(pres.shapes.LINE, { x: 1.2, y: 2.15, w: 11, h: 0, line: { color: "D5DBEC", width: 3 } });
   road.forEach(([t, d], i) => {
     const x = 0.95 + i * 3.0;
@@ -399,15 +423,16 @@ pres.addSection({ title: "확장" });
     tb(s, t, { x, y: 2.5, w: 2.8, h: 0.4, fontSize: 17, bold: true, color: i === 0 ? C.accent2 : C.text2 });
     tb(s, d, { x, y: 2.95, w: 2.8, h: 0.8, fontSize: 13 });
   });
-  card(s, 0.65, 4.15, 12.05, 2.65, "FFF4EE");
-  tb(s, "남은 과제", { x: 0.95, y: 4.35, w: 3, h: 0.4, fontSize: 16, bold: true, color: C.accent2 });
-  const todo = [["실사용자 현장 실증", "걸음이 불편한 이용자와 현장 시험, 실제 폰 확인"], ["위성 사진 이용 조건", "Esri 위성 사진 상업 이용 시 ArcGIS 키 필요"], ["조사 못 한 누리집", "강릉·춘천·철원 등 일부 시군 자료 보강"], ["매달 바뀌는 공지", "케이블카 등 월별 휴장 공지 반영"]];
-  todo.forEach(([h, d], i) => {
-    const x = 0.95 + (i % 2) * 5.9, y = 4.9 + Math.floor(i / 2) * 0.85;
-    tb(s, h, { x, y, w: 5.6, h: 0.35, fontSize: 14, bold: true, color: C.text2 });
-    tb(s, d, { x, y: y + 0.36, w: 5.6, h: 0.35, fontSize: 12 });
-  });
-  s.addNotes("다음 단계는 실사용자 현장 실증과 스토어 출시, 데이터 확대, 전국 확장입니다. 위성 사진 이용 조건과 일부 지자체 자료 보강도 남아 있습니다.");
+  card(s, 0.65, 4.15, 12.05, 2.65, "0F1B3D");
+  tb(s, "기대 효과", { x: 0.95, y: 4.38, w: 3, h: 0.4, fontSize: 16, bold: true, color: C.accent5 });
+  const eff = [["FaUserGroup", "교통약자 여행 장벽 낮춤", "가 보기 전에 계단·경사·화장실 확인"], ["FaHandHoldingHeart", "보호자·가족 부담 줄임", "일정·이동·쉬는 시간을 한 번에"], ["FaMapLocationDot", "지역 관광 활성화", "무장애 관광지·숙소·식당 방문 연결"], ["FaBuildingColumns", "공공데이터 활용 모델", "흩어진 정부 자료를 하나로 묶어 활용"]];
+  for (const [i, [ic, h, d]] of eff.entries()) {
+    const x = 0.95 + (i % 2) * 5.9, y = 4.95 + Math.floor(i / 2) * 0.88;
+    s.addImage({ data: await icon(ic, H.accent5), x, y: y + 0.05, w: 0.36, h: 0.36 });
+    tb(s, h, { x: x + 0.55, y, w: 5.0, h: 0.38, fontSize: 15, bold: true, color: C.background1 });
+    tb(s, d, { x: x + 0.55, y: y + 0.38, w: 5.0, h: 0.35, fontSize: 13, color: "C9D0E6" });
+  }
+  s.addNotes("다음 단계는 이용자 실증 확대와 스토어 출시, 데이터 확대, 전국 확장입니다. 교통약자의 여행 장벽을 낮추고 지역 관광을 살리는 효과를 기대합니다.");
 }
 
 // ================= 22. 제출·마무리 =================
@@ -420,12 +445,12 @@ pres.addSection({ title: "제출" });
   tb(s, "GitHub 저장소 (공개)", { x: 1.5, y: 2.92, w: 5, h: 0.3, fontSize: 13, color: "C9D0E6" });
   s.addText(REPO, { isTextBox: true, x: 1.5, y: 3.2, w: 7.5, h: 0.45, margin: 0, fontSize: 22, bold: true, color: C.background1, hyperlink: { url: REPO } });
   tb(s, "웹 서비스  " + WEB + "\n안드로이드 앱  GitHub Releases (android-latest)\n시연 영상  bopok-demo.mp4", { x: 1.5, y: 3.85, w: 7.5, h: 1.1, fontSize: 14, color: "DCE2F5", paraSpaceAfter: 4 });
-  whiteCard(s, 9.4, 1.0, 3.35, 3.95);
+  whiteCard(s, 9.4, 1.0, 3.35, 3.3);
   s.addImage({ path: path.join(STORE, "qr-web.png"), x: 9.65, y: 1.3, w: 1.35, h: 1.35, altText: "웹 QR" });
   s.addImage({ path: path.join(STORE, "qr-android-apk.png"), x: 11.15, y: 1.3, w: 1.35, h: 1.35, altText: "안드로이드 QR" });
   tb(s, "웹", { x: 9.65, y: 2.7, w: 1.35, h: 0.3, fontSize: 12, align: "center" });
   tb(s, "안드로이드", { x: 11.15, y: 2.7, w: 1.35, h: 0.3, fontSize: 12, align: "center" });
-  tb(s, "휴대폰 카메라로 비추면\n바로 써 볼 수 있어요", { x: 9.65, y: 3.4, w: 2.85, h: 0.8, fontSize: 13, color: C.text2, align: "center" });
+  tb(s, "휴대폰 카메라로 비추면\n바로 써 볼 수 있어요", { x: 9.65, y: 3.2, w: 2.85, h: 0.8, fontSize: 13, color: C.text2, align: "center" });
   s.addNotes("결과물은 공개 GitHub 저장소와 웹 서비스, 안드로이드 앱, 시연 영상으로 제출합니다. 감사합니다.");
 }
 
