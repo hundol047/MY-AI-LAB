@@ -1,4 +1,5 @@
-{"fetchedAt":"2026-12-05T01:58:57.854Z","source":"한국관광공사 TourAPI KorService2","places":[
+{"fetchedAt":"2026-12-06T01:05:37.592Z","source":"한국관광공사 TourAPI KorService2","places":[
+{"id":"2773046","type":"12","name":"사천진항","address":"강원특별자치도 강릉시 사천면 진리해변길 68-23","lat":37.8367869,"lng":128.8781767,"sourceModified":"20261205013001","hours":"상시 개방","closed":"","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2681536","type":"12","name":"망경대산자연휴양림","address":"강원특별자치도 영월군 산솔면 선도우길 177","lat":37.1838677925,"lng":128.5934844424,"sourceModified":"20261204164412","hours":"[휴양림]- 상시 개방[숙박시설]- 입실 15:00- 퇴실 11:00","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2773567","type":"12","name":"백골병단전적비","address":"강원특별자치도 인제군 북면 용대리 182-16","lat":38.2211903611,"lng":128.3693939814,"sourceModified":"20261204163455","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2786179","type":"12","name":"마운틴코스터","address":"강원특별자치도 평창군 대관령면 올림픽로 715","lat":37.630265505,"lng":128.675485438,"sourceModified":"20261204154410","hours":"09:30~17:30 ※ 평일 정비시간 12:00~13:30","closed":"매주 월요일 (공휴일 제외)※ 우천 시 휴장","source":"한국관광공사 TourAPI KorService2"},
@@ -837,7 +838,6 @@
 {"id":"252549","type":"12","name":"세렴폭포","address":"강원특별자치도 원주시 소초면 학곡리","lat":37.382525,"lng":128.060295,"sourceModified":"20261022092328","hours":"[세렴폭포까지 입산가능 시간]-하절기(4월~10월) 04:00~14:00-동절기(11월~3월) 05:00~13:00","closed":"","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2616773","type":"12","name":"백운계곡(원주)","address":"강원특별자치도 원주시 귀래면 귀래리 331","lat":37.222013,"lng":127.883095,"sourceModified":"20261022091639","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"1089831","type":"12","name":"광치자연휴양림","address":"강원특별자치도 양구군 국토정중앙면 광치령로1794번길 265","lat":38.1412478882,"lng":128.0710913305,"sourceModified":"20261022091633","hours":"- 일일개장 09:00~18:00- 숙박시설 14:00~익일11:00","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
-{"id":"2773046","type":"12","name":"사천진항","address":"강원특별자치도 강릉시 사천면 진리해변길 68-23","lat":37.8367869,"lng":128.8781767,"sourceModified":"20261021165115","hours":"상시 개방","closed":"","source":"한국관광공사 TourAPI KorService2"},
 {"id":"128752","type":"12","name":"요선정·요선암","address":"강원특별자치도 영월군 무릉도원면 도원운학로 13-39","lat":37.2975851726,"lng":128.261957526,"sourceModified":"20261021150923","hours":"상시 개방","closed":"연중 무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2770458","type":"12","name":"고마루 카르스트","address":"강원특별자치도 평창군 미탄면 고마루길 2","lat":37.2996411472,"lng":128.5054368947,"sourceModified":"20261020145509","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2798331","type":"12","name":"[효석문학100리길 1코스] 문학의 길","address":"강원특별자치도 평창군 봉평면 애강나무길 14","lat":37.6063403887,"lng":128.3762372964,"sourceModified":"20261020142814","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
