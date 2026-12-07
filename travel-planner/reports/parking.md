@@ -1,6 +1,6 @@
 # 주차 정보 (한국관광공사 소개정보)
 
-생성: node scripts/bake-parking.mjs. 붙인 곳 303곳 (가능 281 · 불가 21 · 무료 41 · 유료 1)
+생성: node scripts/bake-parking.mjs. 붙인 곳 305곳 (가능 282 · 불가 22 · 무료 41 · 유료 1)
 
 - sutasa: 가능  — 가능
 - alpaca-world: 가능  — 가능 (250대)
@@ -18,7 +18,7 @@
 - bisugumi: 가능  — 가능
 - peace-dam: 가능  — 가능
 - jogyeongcheol: 가능  — 가능
-- kkeomeok-bridge: 불가  — 없음
+- kkeomeok-bridge: 불가  — 불가능
 - ttansan: 가능  — 가능
 - baegamsan-cable: 불가  — 불가능
 - baekdamsa: 가능 paid — 가능 / 셔틀 버스 이용 (어른 편도 2,500원, 소인(18세 이하) 편도 1,200원)
@@ -135,6 +135,7 @@
 - js-cafe: 가능 free — 가능 / 무료
 - cw-tofu: 가능  — 가능
 - cw-cafe: 가능  — 가능
+- hw-makguksu: 가능  — 가능
 - hw-cafe: 가능  — 가능
 - yg-makguksu: 가능  — 가능
 - yg-cafe: 가능  — 가능
@@ -179,6 +180,7 @@
 - pc-migayeon: 가능  — 가능
 - yy-yetteul: 가능  — 가능
 - js-hambaek: 가능  — 가능
+- hw-eojuk: 불가  — 불가능
 - gs-badajeongwon: 가능  — 가능 (약 400대)
 - hc-memilga: 가능  — 가능
 - yw-ogrann: 가능  — 가능
@@ -325,9 +327,7 @@
 - 선자령: 주차 원문 비어 있음
 - 이나트 평창: 주차 원문 비어 있음
 - 태백닭갈비: 주차 원문 비어 있음
-- 햇골막국수: 주차 원문 비어 있음
 - 정선황기막국수: 주차 원문 비어 있음
-- 화천어죽탕: 주차 원문 비어 있음
 - 카페 264: 주차 원문 비어 있음
 - 정동심곡 바다부채길: 주차 원문 비어 있음
 - 보헤미안로스터즈 박이추커피공장: 관광공사 항목 없음
