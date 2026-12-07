@@ -1,4 +1,4 @@
-{"fetchedAt":"2026-12-06T01:05:37.592Z","source":"한국관광공사 TourAPI KorService2","places":[
+{"fetchedAt":"2026-12-07T01:22:52.183Z","source":"한국관광공사 TourAPI KorService2","places":[
 {"id":"2773046","type":"12","name":"사천진항","address":"강원특별자치도 강릉시 사천면 진리해변길 68-23","lat":37.8367869,"lng":128.8781767,"sourceModified":"20261205013001","hours":"상시 개방","closed":"","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2681536","type":"12","name":"망경대산자연휴양림","address":"강원특별자치도 영월군 산솔면 선도우길 177","lat":37.1838677925,"lng":128.5934844424,"sourceModified":"20261204164412","hours":"[휴양림]- 상시 개방[숙박시설]- 입실 15:00- 퇴실 11:00","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2773567","type":"12","name":"백골병단전적비","address":"강원특별자치도 인제군 북면 용대리 182-16","lat":38.2211903611,"lng":128.3693939814,"sourceModified":"20261204163455","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
