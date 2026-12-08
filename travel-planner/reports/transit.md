@@ -1,6 +1,6 @@
 # 오가는 길 시간표 (국토교통부 TAGO)
 
-생성: node scripts/bake-transit.mjs. 열차 기준일 평일 20261215·주말 20261212, 버스 기준일 20261208.
+생성: node scripts/bake-transit.mjs. 열차 기준일 평일 20261215·주말 20261212, 버스 기준일 20261209.
 
 - train 서울역 → 강릉역 weekday: 14편
 - train 강릉역 → 서울역 weekday: 14편
@@ -64,12 +64,12 @@
 - train 진부역 → 동대구역 weekend: 0편
 - train 서울역 → 원주역 weekday: 6편
 - train 원주역 → 서울역 weekday: 6편
-- train 서울역 → 원주역 weekend: 6편
-- train 원주역 → 서울역 weekend: 6편
+- train 서울역 → 원주역 weekend: 7편
+- train 원주역 → 서울역 weekend: 7편
 - train 청량리역 → 원주역 weekday: 21편
 - train 원주역 → 청량리역 weekday: 21편
-- train 청량리역 → 원주역 weekend: 21편
-- train 원주역 → 청량리역 weekend: 21편
+- train 청량리역 → 원주역 weekend: 22편
+- train 원주역 → 청량리역 weekend: 22편
 - train 상봉역 → 원주역 weekday: 2편
 - train 원주역 → 상봉역 weekday: 2편
 - train 상봉역 → 원주역 weekend: 2편
