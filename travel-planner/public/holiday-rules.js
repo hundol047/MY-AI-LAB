@@ -54,7 +54,7 @@ export const HOLIDAY_RULES = {"eulji-observatory":{"newYear":true,"seollal":"am"
 // yanggu-observatory: 매주 월요일 (단, 월요일이 공휴일인 경우 정상운영) / 1월 1일
 // parksookeun: 매주 월요일 (단, 월요일이 공휴일인 경우 개관하며, 그 다음 첫번째 평일에 휴관) / 1월 1일 / 설·추석 오전
 // yanggu-porcelain: 매주 월요일 (단, 월요일이 공휴일인 경우 다음 첫번째 평일에 휴관) / 1월 1일 / 설·추석 오전
-// yanggu-modern: 매주 월요일 / 1월 1일 / 설·추석 오전
+// yanggu-modern: 매주 월요일(월요일이 국가공휴일인 경우 관람 가능) / 1월 1일 / 설·추석 당일 오전
 // peace-dam: 설·추석 당일
 // jogyeongcheol: 매주 월요일 (월요일이 공휴일인 경우 익일 휴무) / 1월 1일 / 설·추석 당일
 // parkinhwan: 매주 월요일 / 1월 1일 / 설·추석 당일
