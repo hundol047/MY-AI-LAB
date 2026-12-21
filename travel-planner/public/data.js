@@ -295,7 +295,7 @@ for (const p of PLACES) if (ACCESS[p.id]) {
 // tentative: 매년 열리지만 올해 날짜가 아직 발표되지 않은 축제 → 해당 월에 안내만
 export const FESTIVALS = [
   { id: "f-hwacheon", name: "화천 산천어축제", alias: ["얼음나라화천 산천어축제"], region: "chuncheon", area: "hwacheon", lat: 38.1126, lng: 127.7099, start: "2027-01-09", end: "2027-01-31", hours: ["10:00", "17:00"], stay: 150, desc: "얼음낚시·맨손잡기", wiki: "화천산천어축제" },
-  { id: "f-trout", name: "평창송어축제", region: "pyeongchang", area: "odaesan", lat: 37.6400, lng: 128.5600, start: "2027-01-01", end: "2027-01-31", hours: ["10:00", "17:00"], stay: 120, desc: "오대천 얼음낚시", wiki: "평창송어축제" },
+  { id: "f-trout", name: "평창송어축제", region: "pyeongchang", area: "odaesan", lat: 37.64, lng: 128.56, start: "2027-01-08", end: "2027-02-09", hours: ["10:00", "17:00"], stay: 120, desc: "오대천 얼음낚시", wiki: "평창송어축제" },
   { id: "f-ginkgo", group: "ginkgo", name: "원주 반계리 은행나무축제", photoAt: "원주 반계리 은행나무", region: "wonju", area: "ganhyeon", lat: 37.2939, lng: 127.7879, start: "2026-10-30", end: "2026-11-12", hours: ["10:00", "17:00"], stay: 60, desc: "800년 은행나무 단풍", wiki: "원주 반계리 은행나무" },
 
   { id: "t-christmas", name: "강릉 크리스마스 겨울축제", region: "gangneung", months: [12, 1], desc: "월화거리·안목해변 불빛 축제" },
