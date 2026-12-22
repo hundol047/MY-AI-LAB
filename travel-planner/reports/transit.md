@@ -1,6 +1,6 @@
 # 오가는 길 시간표 (국토교통부 TAGO)
 
-생성: node scripts/bake-transit.mjs. 열차 기준일 평일 20261222·주말 20261226, 버스 기준일 20261221.
+생성: node scripts/bake-transit.mjs. 열차 기준일 평일 20261229·주말 20261226, 버스 기준일 20261223.
 
 - train 서울역 → 강릉역 weekday: 14편
 - train 강릉역 → 서울역 weekday: 14편
@@ -134,7 +134,7 @@
 - intercity 춘천 시외버스터미널 → 김포국제공항 all: 0편
 - intercity 부산동부터미널 → 춘천 시외버스터미널 all: 0편
 - intercity 춘천 시외버스터미널 → 부산동부터미널 all: 0편
-- intercity 대전복합터미널 → 춘천 시외버스터미널 all: 0편
+- intercity 대전복합터미널 → 춘천 시외버스터미널 all: 8편
 - intercity 춘천 시외버스터미널 → 대전복합터미널 all: 0편
 - intercity 동서울종합터미널 → 진부 시외버스터미널 all: 0편
 - intercity 진부 시외버스터미널 → 동서울종합터미널 all: 0편
@@ -153,7 +153,7 @@
 - express 동서울종합터미널 → 원주 고속버스터미널 all: 0편
 - express 원주 고속버스터미널 → 동서울종합터미널 all: 0편
 - express 서울고속버스터미널 → 원주 고속버스터미널 all: 70편
-- express 원주 고속버스터미널 → 서울고속버스터미널 all: 76편
+- express 원주 고속버스터미널 → 서울고속버스터미널 all: 71편
 - intercity 동서울종합터미널 → 원주 시외버스터미널 all: 0편
 - intercity 원주 시외버스터미널 → 동서울종합터미널 all: 0편
 - intercity 서울고속버스터미널 → 원주 시외버스터미널 all: 0편
@@ -166,5 +166,5 @@
 - intercity 원주 시외버스터미널 → 김포국제공항 all: 0편
 - intercity 부산동부터미널 → 원주 시외버스터미널 all: 0편
 - intercity 원주 시외버스터미널 → 부산동부터미널 all: 0편
-- intercity 대전복합터미널 → 원주 시외버스터미널 all: 0편
-- intercity 원주 시외버스터미널 → 대전복합터미널 all: 0편
+- intercity 대전복합터미널 → 원주 시외버스터미널 all: 7편
+- intercity 원주 시외버스터미널 → 대전복합터미널 all: 10편
