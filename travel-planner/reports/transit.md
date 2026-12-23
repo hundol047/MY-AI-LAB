@@ -1,6 +1,6 @@
 # 오가는 길 시간표 (국토교통부 TAGO)
 
-생성: node scripts/bake-transit.mjs. 열차 기준일 평일 20261229·주말 20261226, 버스 기준일 20261223.
+생성: node scripts/bake-transit.mjs. 열차 기준일 평일 20261229·주말 20261226, 버스 기준일 20261225.
 
 - train 서울역 → 강릉역 weekday: 14편
 - train 강릉역 → 서울역 weekday: 14편
@@ -82,9 +82,9 @@
 - train 원주역 → 동대구역 weekday: 0편
 - train 동대구역 → 원주역 weekend: 0편
 - train 원주역 → 동대구역 weekend: 0편
-- express 동서울종합터미널 → 강릉 고속버스터미널 all: 12편
+- express 동서울종합터미널 → 강릉 고속버스터미널 all: 14편
 - express 강릉 고속버스터미널 → 동서울종합터미널 all: 12편
-- express 서울고속버스터미널 → 강릉 고속버스터미널 all: 23편
+- express 서울고속버스터미널 → 강릉 고속버스터미널 all: 26편
 - express 강릉 고속버스터미널 → 서울고속버스터미널 all: 23편
 - intercity 동서울종합터미널 → 강릉 시외버스터미널 all: 0편
 - intercity 강릉 시외버스터미널 → 동서울종합터미널 all: 0편
@@ -100,10 +100,10 @@
 - intercity 강릉 시외버스터미널 → 부산동부터미널 all: 0편
 - intercity 대전복합터미널 → 강릉 시외버스터미널 all: 0편
 - intercity 강릉 시외버스터미널 → 대전복합터미널 all: 0편
-- express 동서울종합터미널 → 속초 고속버스터미널 all: 15편
-- express 속초 고속버스터미널 → 동서울종합터미널 all: 15편
-- express 서울고속버스터미널 → 속초 고속버스터미널 all: 45편
-- express 속초 고속버스터미널 → 서울고속버스터미널 all: 45편
+- express 동서울종합터미널 → 속초 고속버스터미널 all: 18편
+- express 속초 고속버스터미널 → 동서울종합터미널 all: 22편
+- express 서울고속버스터미널 → 속초 고속버스터미널 all: 70편
+- express 속초 고속버스터미널 → 서울고속버스터미널 all: 61편
 - intercity 동서울종합터미널 → 속초 시외버스터미널 all: 0편
 - intercity 속초 시외버스터미널 → 동서울종합터미널 all: 0편
 - intercity 서울고속버스터미널 → 속초 시외버스터미널 all: 0편
@@ -152,8 +152,8 @@
 - intercity 진부 시외버스터미널 → 대전복합터미널 all: 0편
 - express 동서울종합터미널 → 원주 고속버스터미널 all: 0편
 - express 원주 고속버스터미널 → 동서울종합터미널 all: 0편
-- express 서울고속버스터미널 → 원주 고속버스터미널 all: 70편
-- express 원주 고속버스터미널 → 서울고속버스터미널 all: 71편
+- express 서울고속버스터미널 → 원주 고속버스터미널 all: 98편
+- express 원주 고속버스터미널 → 서울고속버스터미널 all: 100편
 - intercity 동서울종합터미널 → 원주 시외버스터미널 all: 0편
 - intercity 원주 시외버스터미널 → 동서울종합터미널 all: 0편
 - intercity 서울고속버스터미널 → 원주 시외버스터미널 all: 0편

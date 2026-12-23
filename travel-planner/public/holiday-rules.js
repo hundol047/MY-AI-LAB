@@ -11,7 +11,7 @@ export const HOLIDAY_RULES = {"eulji-observatory":{"newYear":true,"seollal":"am"
 "yanggu-modern":{"newYear":true,"seollal":"am","chuseok":"am"},
 "peace-dam":{"seollal":"day","chuseok":"day"},
 "jogyeongcheol":{"newYear":true,"seollal":"day","chuseok":"day","shiftNext":true,"holidayOpen":true},
-"parkinhwan":{"newYear":true,"seollal":"day","chuseok":"day"},
+"parkinhwan":{"newYear":true,"seollal":"day","chuseok":"day","shiftNext":true,"holidayOpen":true},
 "inje-folk":{"newYear":true,"seollal":"day","chuseok":"day","shiftNext":true,"holidayOpen":true},
 "birch-museum":{"holidayOpen":true},
 "jangneung":{"shiftNext":true,"holidayOpen":true},
@@ -57,7 +57,7 @@ export const HOLIDAY_RULES = {"eulji-observatory":{"newYear":true,"seollal":"am"
 // yanggu-modern: 매주 월요일(월요일이 국가공휴일인 경우 관람 가능) / 1월 1일 / 설·추석 당일 오전
 // peace-dam: 설·추석 당일
 // jogyeongcheol: 매주 월요일 (월요일이 공휴일인 경우 익일 휴무) / 1월 1일 / 설·추석 당일
-// parkinhwan: 매주 월요일 / 1월 1일 / 설·추석 당일
+// parkinhwan: 매주 월요일 (단, 월요일이 공휴일인 경우 익일 휴관) / 1월 1일 / 설·추석 당일
 // inje-folk: 매주 월요일(단, 월요일이 법정공휴일인 경우 다음날 휴관) / 1월 1일 / 설·추석 당일
 // birch-museum: 매주 화요일~목요일 (단, 휴관일이 공휴일인 경우 개관)
 // jangneung: 매주 월요일※ 단, 월요일이 공휴일인 경우 개방하며, 그 다음 평일에 휴관
@@ -83,7 +83,7 @@ export const HOLIDAY_RULES = {"eulji-observatory":{"newYear":true,"seollal":"am"
 // heo-park: 매주 월요일 / 1월 1일 / 설·추석 당일
 // solhyang: 매주 월요일 (단, 월요일이 공휴일인 경우 그 다음날 휴원)
 // dojjaebi: 매주 월요일 (단, 월요일이 공휴일인 경우 그 다음 평일 휴장)※ 체험시설은 실외 체험시설로 기상 악화 시 안전상 운영 중단될 수 있음
-// samcheok-cable: 매월 첫째 주, 셋째 주 화요일 (단, 공휴일인 경우 다음 평일 휴무) / ※ 기상(강풍) 상황에 따라 운행이 중단될 수 있음
+// samcheok-cable: 매월 첫째 주, 셋째 주 화요일 (단, 공휴일인 경우 다음 평일 휴무)※ 기상(강풍) 상황에 따라 운행이 중단될 수 있음
 // kimyoujeong: 매주 월요일 / 1월 1일 / 설·추석 당일
 // cc-museum: 매주 월요일 / 1월 1일 / 설·추석 당일※ 단, 월요일이 공휴일이면 다음 첫 번째 평일에 휴관
 // hantan-trail: 매주 화요일 / 1월 1일 / 설·추석 당일
