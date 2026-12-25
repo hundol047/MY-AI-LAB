@@ -1,4 +1,4 @@
-{"fetchedAt":"2026-12-24T23:40:15.666Z","source":"한국관광공사 TourAPI KorService2","places":[
+{"fetchedAt":"2026-12-25T23:29:54.777Z","source":"한국관광공사 TourAPI KorService2","places":[
 {"id":"2702541","type":"12","name":"소양로비석군","address":"강원특별자치도 춘천시 소양로1가","lat":37.8933737258,"lng":127.7314606703,"sourceModified":"20261224134822","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"128783","type":"12","name":"춘천 근화동 당간지주","address":"강원특별자치도 춘천시 당간지주길","lat":37.8921459098,"lng":127.721472792,"sourceModified":"20261224134219","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
 {"id":"2774537","type":"12","name":"의암공원","address":"강원특별자치도 춘천시 수변공원길 18","lat":37.8736118093,"lng":127.7081079835,"sourceModified":"20261224115013","hours":"상시 개방","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
