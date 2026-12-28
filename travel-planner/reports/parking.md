@@ -1,6 +1,6 @@
 # 주차 정보 (한국관광공사 소개정보)
 
-생성: node scripts/bake-parking.mjs. 붙인 곳 306곳 (가능 282 · 불가 23 · 무료 41 · 유료 1)
+생성: node scripts/bake-parking.mjs. 붙인 곳 306곳 (가능 281 · 불가 24 · 무료 41 · 유료 1)
 
 - sutasa: 가능  — 가능
 - alpaca-world: 가능  — 가능 (250대)
@@ -22,12 +22,12 @@
 - ttansan: 가능  — 가능
 - baegamsan-cable: 불가  — 불가능
 - baekdamsa: 가능 paid — 가능 / 셔틀 버스 이용 (어른 편도 2,500원, 소인(18세 이하) 편도 1,200원)
-- parkinhwan: 가능 free — 무료
 - bangtaesan-forest: 가능  — 가능
 - manhae-village: 가능  — 가능
 - pungsuwon: 가능  — 가능
 - birch-museum: 가능 free — 무료
 - cheongtaesan: 가능  — 가능
+- welli-ski: 가능 free — 무료
 - jangneung: 가능  — 가능
 - gossigul: 가능  — 가능 (약 110대)
 - byeolmaro: 가능 free — 가능요금 (무료)
@@ -230,7 +230,7 @@
 - cc-myeongdong-sangol: 가능  — 가능
 - cc-mebau-makguksu: 가능  — 가능
 - cc-jangho-grill: 가능 free — 가능요금 (무료)
-- cc-sonsu-kalguksu: 가능  — 가능
+- cc-sonsu-kalguksu: 불가  — 불가능
 - cc-owol-school: 가능 free — 가능요금 (무료)
 - nami-seomhyanggi: 가능  — 가능
 - wj-yangbanne: 가능  — 가능
@@ -249,7 +249,7 @@
 - hyangho-beach: 가능  — 가능
 - jeongdongjin: 가능  — 가능
 - terarosa: 가능 free — 가능요금 (무료)
-- toetmaru: 가능  — 있음
+- toetmaru: 가능  — 가능
 - chodang-tofu: 가능  — 가능 (30대)
 - jjamppong-tofu: 가능  — 가능 (50대)
 - ojukheon: 가능 free — 무료
@@ -313,10 +313,10 @@
 
 - 양구백자박물관: 주차 원문 비어 있음
 - 양구근현대사박물관: 주차 원문 비어 있음
+- 박인환문학관: 주차 원문 비어 있음
 - 인제 산촌민속박물관: 주차 원문 비어 있음
 - 내린천 래프팅: 주차 원문 비어 있음
 - 횡성 루지체험장: 주차 원문 비어 있음
-- 웰리힐리파크 스키장: 소개정보를 받지 못함
 - 하이원 스키장: 주차 원문 비어 있음
 - 철암탄광역사촌: 주차 원문 비어 있음
 - 삼척 해양레일바이크: 주차 원문 비어 있음

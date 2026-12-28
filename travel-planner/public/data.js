@@ -300,8 +300,8 @@ export const FESTIVALS = [
 
   { id: "t-christmas", name: "강릉 크리스마스 겨울축제", region: "gangneung", months: [12, 1], desc: "월화거리·안목해변 불빛 축제" },
   { id: "t-sunrise", name: "정동진·경포 해맞이", region: "gangneung", months: [1], desc: "1월 1일 해돋이" },
-  { id: "t-hongcheon", name: "홍천강 꽁꽁축제", region: "chuncheon", months: [1], desc: "홍천강 얼음낚시" },
-  { id: "t-daegwallyeong", name: "대관령 눈꽃축제", region: "pyeongchang", months: [1, 2], desc: "눈조각과 눈썰매" },
+  { id: "t-hongcheon", name: "홍천강 꽁꽁축제", region: "chuncheon", area: "hongcheon", lat: 37.6881, lng: 127.8867, months: [1], start: "2027-01-08", end: "2027-01-24", hours: ["09:00", "18:00"], stay: 90, desc: "홍천강 얼음낚시" },
+  { id: "t-daegwallyeong", name: "대관령 눈꽃축제", region: "pyeongchang", area: "daegwallyeong", lat: 37.6725, lng: 128.711, months: [1, 2], start: "2027-01-29", end: "2027-02-09", hours: ["09:30", "17:30"], stay: 90, desc: "눈조각과 눈썰매" },
   { id: "t-taebaek", name: "태백산 눈축제", region: "pyeongchang", months: [1, 2], desc: "태백산국립공원 눈조각" },
   { id: "t-yeongwol", name: "영월 단종문화제", region: "pyeongchang", months: [4], desc: "단종 국장 재현" },
   { id: "t-mime", name: "춘천 마임축제", region: "chuncheon", months: [5], desc: "거리 공연 축제" },
