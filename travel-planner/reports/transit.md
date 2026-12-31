@@ -1,6 +1,6 @@
 # 오가는 길 시간표 (국토교통부 TAGO)
 
-생성: node scripts/bake-transit.mjs. 열차 기준일 평일 20270105·주말 20270102, 버스 기준일 20261231.
+생성: node scripts/bake-transit.mjs. 열차 기준일 평일 20270105·주말 20270102, 버스 기준일 20270101.
 
 - train 서울역 → 강릉역 weekday: 14편
 - train 강릉역 → 서울역 weekday: 14편
@@ -82,11 +82,11 @@
 - train 원주역 → 동대구역 weekday: 0편
 - train 동대구역 → 원주역 weekend: 0편
 - train 원주역 → 동대구역 weekend: 0편
-- express 동서울종합터미널 → 강릉 고속버스터미널 all: 19편
-- express 강릉 고속버스터미널 → 동서울종합터미널 all: 12편
-- express 서울고속버스터미널 → 강릉 고속버스터미널 all: 39편
-- express 강릉 고속버스터미널 → 서울고속버스터미널 all: 23편
-- intercity 동서울종합터미널 → 강릉 시외버스터미널 all: 17편
+- express 동서울종합터미널 → 강릉 고속버스터미널 all: 12편
+- express 강릉 고속버스터미널 → 동서울종합터미널 all: 13편
+- express 서울고속버스터미널 → 강릉 고속버스터미널 all: 24편
+- express 강릉 고속버스터미널 → 서울고속버스터미널 all: 33편
+- intercity 동서울종합터미널 → 강릉 시외버스터미널 all: 13편
 - intercity 강릉 시외버스터미널 → 동서울종합터미널 all: 0편
 - intercity 서울고속버스터미널 → 강릉 시외버스터미널 all: 0편
 - intercity 강릉 시외버스터미널 → 서울고속버스터미널 all: 0편
@@ -100,12 +100,12 @@
 - intercity 강릉 시외버스터미널 → 부산동부터미널 all: 0편
 - intercity 대전복합터미널 → 강릉 시외버스터미널 all: 0편
 - intercity 강릉 시외버스터미널 → 대전복합터미널 all: 0편
-- express 동서울종합터미널 → 속초 고속버스터미널 all: 18편
+- express 동서울종합터미널 → 속초 고속버스터미널 all: 15편
 - express 속초 고속버스터미널 → 동서울종합터미널 all: 18편
-- express 서울고속버스터미널 → 속초 고속버스터미널 all: 84편
-- express 속초 고속버스터미널 → 서울고속버스터미널 all: 51편
-- intercity 동서울종합터미널 → 속초 시외버스터미널 all: 51편
-- intercity 속초 시외버스터미널 → 동서울종합터미널 all: 34편
+- express 서울고속버스터미널 → 속초 고속버스터미널 all: 50편
+- express 속초 고속버스터미널 → 서울고속버스터미널 all: 68편
+- intercity 동서울종합터미널 → 속초 시외버스터미널 all: 33편
+- intercity 속초 시외버스터미널 → 동서울종합터미널 all: 42편
 - intercity 서울고속버스터미널 → 속초 시외버스터미널 all: 0편
 - intercity 속초 시외버스터미널 → 서울고속버스터미널 all: 0편
 - intercity 상봉역 → 속초 시외버스터미널 all: 0편
@@ -114,7 +114,7 @@
 - intercity 속초 시외버스터미널 → 인천국제공항 all: 4편
 - intercity 김포국제공항 → 속초 시외버스터미널 all: 0편
 - intercity 속초 시외버스터미널 → 김포국제공항 all: 0편
-- intercity 부산동부터미널 → 속초 시외버스터미널 all: 4편
+- intercity 부산동부터미널 → 속초 시외버스터미널 all: 3편
 - intercity 속초 시외버스터미널 → 부산동부터미널 all: 4편
 - intercity 대전복합터미널 → 속초 시외버스터미널 all: 2편
 - intercity 속초 시외버스터미널 → 대전복합터미널 all: 1편
@@ -152,10 +152,10 @@
 - intercity 진부 시외버스터미널 → 대전복합터미널 all: 0편
 - express 동서울종합터미널 → 원주 고속버스터미널 all: 0편
 - express 원주 고속버스터미널 → 동서울종합터미널 all: 0편
-- express 서울고속버스터미널 → 원주 고속버스터미널 all: 70편
-- express 원주 고속버스터미널 → 서울고속버스터미널 all: 71편
-- intercity 동서울종합터미널 → 원주 시외버스터미널 all: 41편
-- intercity 원주 시외버스터미널 → 동서울종합터미널 all: 42편
+- express 서울고속버스터미널 → 원주 고속버스터미널 all: 97편
+- express 원주 고속버스터미널 → 서울고속버스터미널 all: 92편
+- intercity 동서울종합터미널 → 원주 시외버스터미널 all: 40편
+- intercity 원주 시외버스터미널 → 동서울종합터미널 all: 41편
 - intercity 서울고속버스터미널 → 원주 시외버스터미널 all: 0편
 - intercity 원주 시외버스터미널 → 서울고속버스터미널 all: 0편
 - intercity 상봉역 → 원주 시외버스터미널 all: 0편
