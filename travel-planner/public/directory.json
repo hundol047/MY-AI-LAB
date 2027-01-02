@@ -1,4 +1,4 @@
-{"fetchedAt":"2027-01-01T00:51:55.289Z","source":"한국관광공사 TourAPI KorService2","places":[
+{"fetchedAt":"2027-01-02T00:52:03.236Z","source":"한국관광공사 TourAPI KorService2","places":[
 {"id":"586143","type":"12","name":"용평워터파크","address":"강원특별자치도 평창군 대관령면 올림픽로 715","lat":37.6508969212,"lng":128.7054957941,"sourceModified":"20261231163933","hours":"- 종일권 10:00~17:30 (입장 마감 17:00)- 오후권 14:00~17:30 (입장 마감 17:00)","closed":"매주 수요일","source":"한국관광공사 TourAPI KorService2"},
 {"id":"1071342","type":"12","name":"알펜시아 오션700","address":"강원특별자치도 평창군 대관령면 솔봉로 325","lat":37.6611814963,"lng":128.6907385674,"sourceModified":"20261231163637","hours":"- 10:00~17:00 ※ 자세한 사항은 홈페이지 참조","closed":"매주 화요일, 수요일","source":"한국관광공사 TourAPI KorService2"},
 {"id":"125730","type":"12","name":"금강굴","address":"강원특별자치도 속초시 설악동","lat":38.1645,"lng":128.4639,"sourceModified":"20261231155511","hours":"코스별 입산 통제시간 상이하므로 홈페이지 참조","closed":"연중무휴","source":"한국관광공사 TourAPI KorService2"},
